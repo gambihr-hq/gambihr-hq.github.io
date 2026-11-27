@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GambiHR — The HR system your people actually enjoy using</title>
+  <meta name="description" content="GambiHR is an all-in-one HRIS: employee records, payroll, leave, attendance, recruitment and performance in one place. Book a free demo." />
+  <meta name="theme-color" content="#5b3df5" />
+  <!-- Site address: change these if you move to your own domain -->
+  <link rel="canonical" href="https://gambihr-hq.github.io/" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
+  <!-- Link previews (WhatsApp, LinkedIn, Facebook, X) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="GambiHR" />
+  <meta property="og:title" content="GambiHR — Run all of HR from one simple place" />
+  <meta property="og:description" content="Employee records, payroll, leave, attendance, hiring and performance in one HR system. Book a free demo." />
+  <meta property="og:url" content="https://gambihr-hq.github.io/" />
+  <meta property="og:image" content="https://gambihr-hq.github.io/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="GambiHR — Run all of HR from one simple place" />
+  <meta name="twitter:description" content="Employee records, payroll, leave, attendance, hiring and performance in one HR system." />
+  <meta name="twitter:image" content="https://gambihr-hq.github.io/og-image.png" />
+
+  <!-- Structured data so Google understands what GambiHR is -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "GambiHR",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "description": "All-in-one HRIS: employee records, payroll, leave, attendance, recruitment and performance.",
+    "url": "https://gambihr-hq.github.io/",
+    "offers": [
+      { "@type": "Offer", "name": "Starter", "price": "4", "priceCurrency": "USD", "description": "Per employee per month" },
+      { "@type": "Offer", "name": "Growth", "price": "8", "priceCurrency": "USD", "description": "Per employee per month" }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="logo" aria-label="GambiHR home">
+        <span class="logo-mark">G</span><span>Gambi<strong>HR</strong></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#features">Services</a>
+        <a href="#how">How it works</a>
+        <a href="#about">About us</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#security">Security</a>
+        <a href="#faq">FAQ</a>
+        <a href="#demo" class="btn btn-primary btn-sm">Book a demo</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">All-in-one HRIS</span>
+          <h1>Run all of HR from <span class="accent">one simple place</span>.</h1>
+          <p class="lead">
+            GambiHR brings employee records, payroll, leave, attendance, hiring and performance
+            together — so your HR team spends less time on spreadsheets and more time on people.
+          </p>
+          <div class="hero-cta">
+            <a href="#demo" class="btn btn-primary">Book a free demo</a>
+            <a href="#pricing" class="btn btn-ghost">See pricing →</a>
+          </div>
+          <ul class="hero-points">
+            <li>✓ Set up in days, not months</li>
+            <li>✓ Free data migration</li>
+            <li>✓ No long-term contract</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="mock">
+            <div class="mock-bar"><i></i><i></i><i></i><span>app.gambihr.com</span></div>
+            <div class="mock-body">
+              <aside class="mock-side">
+                <b class="on">Dashboard</b><b>Employees</b><b>Payroll</b><b>Leave</b><b>Recruiting</b><b>Reports</b>
+              </aside>
+              <div class="mock-main">
+                <div class="mock-stats">
+                  <div><small>Headcount</small><strong>248</strong><em class="up">+12 this quarter</em></div>
+                  <div><small>On leave today</small><strong>9</strong><em>3 pending approval</em></div>
+                  <div><small>Next payroll</small><strong>Dec 28</strong><em class="up">Ready to run</em></div>
+                </div>
+                <div class="mock-chart">
+                  <small>Attendance this week</small>
+                  <div class="bars"><span style="--h:78%"></span><span style="--h:92%"></span><span style="--h:88%"></span><span style="--h:95%"></span><span style="--h:70%"></span></div>
+                  <div class="bar-labels"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span></div>
+                </div>
+                <div class="mock-list">
+                  <div><span class="av" style="--c:#7c5cff">AK</span> Annual leave request <em>Approve</em></div>
+                  <div><span class="av" style="--c:#16b57f">MS</span> New hire onboarding <em>3/5 done</em></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="stats">
+      <div class="container stats-grid">
+        <div><strong>70%</strong><span>less time on HR admin</span></div>
+        <div><strong>1 day</strong><span>to run payroll, start to finish</span></div>
+        <div><strong>24/7</strong><span>employee self-service</span></div>
+        <div><strong>99.9%</strong><span>uptime, backed up daily</span></div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES / SERVICES ============ -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">What we provide</span>
+          <h2>Everything HR needs, nothing it doesn't</h2>
+          <p>Pick the modules you need today and switch on more as you grow.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature">
+            <div class="ficon">👥</div>
+            <h3>Employee records</h3>
+            <p>One secure profile per employee — contracts, documents, job history, emergency contacts and org chart.</p>
+          </article>
+          <article class="feature">
+            <div class="ficon">💸</div>
+            <h3>Payroll</h3>
+            <p>Automatic salary calculations, deductions, allowances and tax, with payslips sent straight to employees.</p>
+          </article>
+          <article class="feature">
+            <div class="ficon">🌴</div>
+            <h3>Leave management</h3>
+            <p>Custom leave policies, one-click approvals and live balances, so nobody has to ask HR "how many days do I have?"</p>
+          </article>
+          <article class="feature">
+            <div class="ficon">⏱️</div>
+            <h3>Time &amp; attendance</h3>
+            <p>Clock in from web or mobile, track shifts and overtime, and feed hours straight into payroll.</p>
+          </article>
+          <article class="feature">
+            <div class="ficon">🎯</div>
+            <h3>Recruitment &amp; onboarding</h3>
+            <p>Post jobs, track candidates through your pipeline and hand new hires a ready-made onboarding checklist.</p>
+          </article>
+          <article class="feature">
+            <div class="ficon">📈</div>
+            <h3>Performance</h3>
+            <p>Goals, reviews and feedback cycles that keep managers and teams aligned all year round.</p>
+          </article>
+          <article class="feature">
+            <div class="ficon">📱</div>
+            <h3>Self-service portal</h3>
+            <p>Employees update their details, download payslips and request leave themselves — from any device.</p>
+          </article>
+          <article class="feature">
+            <div class="ficon">📊</div>
+            <h3>Reports &amp; analytics</h3>
+            <p>Headcount, turnover, payroll cost and absence reports, ready to export whenever leadership asks.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="section section-alt" id="how">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">How it works</span>
+          <h2>Live in three simple steps</h2>
+        </div>
+        <ol class="steps">
+          <li>
+            <span class="step-num">1</span>
+            <h3>Book a demo</h3>
+            <p>We walk you through GambiHR using scenarios from your own business and answer every question.</p>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <h3>We set you up</h3>
+            <p>Our team imports your employee data, configures your policies and payroll, and trains your HR team.</p>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <h3>Go live</h3>
+            <p>Invite your employees and start running HR from one place — with our support team a message away.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div>
+          <span class="eyebrow">Who we are</span>
+          <h2>Built by people who've done HR the hard way</h2>
+          <p>
+            GambiHR started with a simple frustration: HR teams were stuck juggling spreadsheets, paper forms
+            and disconnected tools that were never built for how they actually work.
+          </p>
+          <p>
+            So we built the system we wished existed — one that's powerful enough for growing companies,
+            simple enough for anyone to use, and priced fairly for businesses of every size.
+          </p>
+          <div class="values">
+            <div><strong>Simple first</strong><span>If it needs a manual, we haven't finished designing it.</span></div>
+            <div><strong>Your data is safe</strong><span>Encrypted, backed up daily, and only ever yours.</span></div>
+            <div><strong>Real support</strong><span>Talk to real people who know your setup.</span></div>
+          </div>
+        </div>
+        <aside class="founder">
+          <div class="founder-photo" aria-hidden="true">A</div>
+          <blockquote>
+            "I'll personally walk you through GambiHR and show you exactly how it fits your team. No pressure, no jargon."
+          </blockquote>
+          <p class="founder-name"><strong>Amira</strong><span>Founder, GambiHR</span></p>
+          <a href="#demo" class="btn btn-primary btn-block">Book a demo with me</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ PRICING ============ -->
+    <section class="section section-alt" id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Pricing</span>
+          <h2>Simple, per-employee pricing</h2>
+          <p>No setup fees. No hidden costs. Cancel anytime.</p>
+          <div class="billing-toggle" role="group" aria-label="Billing period">
+            <button class="active" data-billing="monthly">Monthly</button>
+            <button data-billing="annual">Annual <em>Save 20%</em></button>
+          </div>
+        </div>
+
+        <div class="price-grid">
+          <article class="price-card">
+            <h3>Starter</h3>
+            <p class="price-desc">For small teams getting organised.</p>
+            <div class="price"><span class="currency">$</span><span class="amount" data-monthly="4" data-annual="3.20">4</span><span class="per">/ employee / month</span></div>
+            <ul>
+              <li>Employee records &amp; documents</li>
+              <li>Leave management</li>
+              <li>Employee self-service</li>
+              <li>Basic reports</li>
+              <li>Email support</li>
+            </ul>
+            <a href="#demo" class="btn btn-ghost btn-block" data-plan="Starter">Get started</a>
+          </article>
+
+          <article class="price-card featured">
+            <span class="badge">Most popular</span>
+            <h3>Growth</h3>
+            <p class="price-desc">For growing companies running payroll in-house.</p>
+            <div class="price"><span class="currency">$</span><span class="amount" data-monthly="8" data-annual="6.40">8</span><span class="per">/ employee / month</span></div>
+            <ul>
+              <li>Everything in Starter</li>
+              <li>Payroll &amp; payslips</li>
+              <li>Time &amp; attendance</li>
+              <li>Recruitment &amp; onboarding</li>
+              <li>Advanced reports</li>
+              <li>Priority chat support</li>
+            </ul>
+            <a href="#demo" class="btn btn-primary btn-block" data-plan="Growth">Book a demo</a>
+          </article>
+
+          <article class="price-card">
+            <h3>Enterprise</h3>
+            <p class="price-desc">For larger organisations with custom needs.</p>
+            <div class="price"><span class="amount custom">Custom</span></div>
+            <ul>
+              <li>Everything in Growth</li>
+              <li>Performance management</li>
+              <li>Custom workflows &amp; integrations</li>
+              <li>Multiple entities &amp; locations</li>
+              <li>Dedicated account manager</li>
+              <li>On-site training</li>
+            </ul>
+            <a href="#demo" class="btn btn-ghost btn-block" data-plan="Enterprise">Talk to us</a>
+          </article>
+        </div>
+        <p class="price-note">All plans include free setup, data migration and staff training. Minimum 10 employees.</p>
+
+        <!-- Price calculator -->
+        <div class="calc" id="calc">
+          <div class="calc-inputs">
+            <h3>Work out your price</h3>
+            <label class="calc-label" for="calcEmployees">How many employees do you have?</label>
+            <div class="calc-count">
+              <input type="range" id="calcRange" min="10" max="500" step="1" value="50" aria-label="Number of employees" />
+              <input type="number" id="calcEmployees" min="10" max="5000" value="50" />
+            </div>
+            <span class="calc-label">Plan</span>
+            <div class="calc-plans" role="group" aria-label="Plan">
+              <button type="button" data-calc-plan="Starter">Starter</button>
+              <button type="button" data-calc-plan="Growth" class="active">Growth</button>
+            </div>
+            <span class="calc-label">Billing</span>
+            <div class="calc-plans" role="group" aria-label="Billing">
+              <button type="button" data-calc-billing="monthly" class="active">Monthly</button>
+              <button type="button" data-calc-billing="annual">Annual (save 20%)</button>
+            </div>
+          </div>
+          <div class="calc-result" aria-live="polite">
+            <span class="calc-small">Your estimated cost</span>
+            <div class="calc-total"><span id="calcMonthly">$400</span><small>/ month</small></div>
+            <p class="calc-sub" id="calcYearly">$4,800 per year</p>
+            <p class="calc-save" id="calcSave"></p>
+            <p class="calc-enterprise" id="calcEnterprise" hidden>With 500+ employees you'll likely get a better deal on Enterprise. Let's talk.</p>
+            <a href="#demo" class="btn btn-primary btn-block">Book a demo</a>
+          </div>
+        </div>
+
+        <!-- Plan comparison -->
+        <div class="compare-wrap">
+          <h3 class="compare-title">Compare plans</h3>
+          <div class="compare-scroll">
+            <table class="compare">
+              <thead>
+                <tr><th scope="col">Feature</th><th scope="col">Starter</th><th scope="col" class="hl">Growth</th><th scope="col">Enterprise</th></tr>
+              </thead>
+              <tbody>
+                <tr class="group"><th colspan="4"><span>Core HR</span></th></tr>
+                <tr><th scope="row">Employee records &amp; documents</th><td>✓</td><td class="hl">✓</td><td>✓</td></tr>
+                <tr><th scope="row">Org chart</th><td>✓</td><td class="hl">✓</td><td>✓</td></tr>
+                <tr><th scope="row">Employee self-service (web &amp; mobile)</th><td>✓</td><td class="hl">✓</td><td>✓</td></tr>
+                <tr><th scope="row">Leave management</th><td>✓</td><td class="hl">✓</td><td>✓</td></tr>
+                <tr class="group"><th colspan="4"><span>Pay &amp; time</span></th></tr>
+                <tr><th scope="row">Payroll &amp; payslips</th><td>—</td><td class="hl">✓</td><td>✓</td></tr>
+                <tr><th scope="row">Time &amp; attendance</th><td>—</td><td class="hl">✓</td><td>✓</td></tr>
+                <tr><th scope="row">Overtime &amp; shift tracking</th><td>—</td><td class="hl">✓</td><td>✓</td></tr>
+                <tr class="group"><th colspan="4"><span>Talent</span></th></tr>
+                <tr><th scope="row">Recruitment &amp; onboarding</th><td>—</td><td class="hl">✓</td><td>✓</td></tr>
+                <tr><th scope="row">Performance reviews &amp; goals</th><td>—</td><td class="hl">—</td><td>✓</td></tr>
+                <tr class="group"><th colspan="4"><span>Reporting &amp; admin</span></th></tr>
+                <tr><th scope="row">Reports</th><td>Basic</td><td class="hl">Advanced</td><td>Advanced + custom</td></tr>
+                <tr><th scope="row">Multiple entities &amp; locations</th><td>—</td><td class="hl">—</td><td>✓</td></tr>
+                <tr><th scope="row">Custom workflows &amp; integrations</th><td>—</td><td class="hl">—</td><td>✓</td></tr>
+                <tr class="group"><th colspan="4"><span>Support</span></th></tr>
+                <tr><th scope="row">Free setup, migration &amp; training</th><td>✓</td><td class="hl">✓</td><td>✓</td></tr>
+                <tr><th scope="row">Support</th><td>Email</td><td class="hl">Priority chat</td><td>Dedicated manager</td></tr>
+                <tr><th scope="row">On-site training</th><td>—</td><td class="hl">—</td><td>✓</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SECURITY ============ -->
+    <section class="section" id="security">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Security &amp; privacy</span>
+          <h2>Your employee data, protected</h2>
+          <p>HR data is some of the most sensitive information a business holds. Here's how we look after it.</p>
+        </div>
+        <div class="security-grid">
+          <article class="sec-item">
+            <div class="ficon">🔒</div>
+            <h3>Encrypted everywhere</h3>
+            <p>Data is encrypted in transit (TLS) and at rest, so it can't be read if intercepted.</p>
+          </article>
+          <article class="sec-item">
+            <div class="ficon">🛡️</div>
+            <h3>Role-based access</h3>
+            <p>Employees, managers and HR each see only what they need. Payroll stays with payroll.</p>
+          </article>
+          <article class="sec-item">
+            <div class="ficon">💾</div>
+            <h3>Daily backups</h3>
+            <p>Automatic daily backups stored separately, so your records can always be restored.</p>
+          </article>
+          <article class="sec-item">
+            <div class="ficon">📜</div>
+            <h3>Full audit trail</h3>
+            <p>Every change to sensitive records is logged with who made it and when.</p>
+          </article>
+          <article class="sec-item">
+            <div class="ficon">🔑</div>
+            <h3>Secure sign-in</h3>
+            <p>Strong password rules and two-factor authentication keep accounts safe.</p>
+          </article>
+          <article class="sec-item">
+            <div class="ficon">🤝</div>
+            <h3>Your data stays yours</h3>
+            <p>We never sell your data. Export everything any time, and we delete it if you leave.</p>
+          </article>
+        </div>
+        <p class="price-note">Read our <a href="privacy.html" class="text-link">Privacy Policy</a> and <a href="terms.html" class="text-link">Terms of Service</a>.</p>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section section-alt" id="faq">
+      <div class="container narrow">
+        <div class="section-head">
+          <span class="eyebrow">FAQ</span>
+          <h2>Questions, answered</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>How long does it take to get started?</summary>
+            <p>Most companies are live within 1–2 weeks. We handle the data import and setup for you, and train your HR team before launch.</p>
+          </details>
+          <details>
+            <summary>Can you move our existing data into GambiHR?</summary>
+            <p>Yes. Send us your spreadsheets or an export from your current system and we'll migrate it for free on every plan.</p>
+          </details>
+          <details>
+            <summary>Is our employee data secure?</summary>
+            <p>All data is encrypted in transit and at rest, backed up daily, and protected with role-based access so people only see what they should. See <a href="#security" class="text-link">Security &amp; privacy</a> for more.</p>
+          </details>
+          <details>
+            <summary>Do employees need to install anything?</summary>
+            <p>No. GambiHR runs in any web browser on desktop or mobile — employees just log in.</p>
+          </details>
+          <details>
+            <summary>Can we change plans later?</summary>
+            <p>Of course. Upgrade, downgrade or add employees at any time; billing adjusts automatically.</p>
+          </details>
+          <details>
+            <summary>What happens during the demo?</summary>
+            <p>A 30-minute video call where we learn about your team, show you GambiHR live, and answer your questions. There's no obligation to buy.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BOOK A DEMO ============ -->
+    <section class="section demo" id="demo">
+      <div class="container demo-grid">
+        <div class="demo-copy">
+          <span class="eyebrow light">Book a demo</span>
+          <h2>See GambiHR in action</h2>
+          <p>Pick a time on my calendar and I'll give you a personal 30-minute walkthrough tailored to your team. You'll get an instant confirmation and calendar invite.</p>
+          <ul class="demo-points">
+            <li>✓ Live walkthrough of the modules you care about</li>
+            <li>✓ Pricing tailored to your headcount</li>
+            <li>✓ A clear plan for getting you live</li>
+          </ul>
+        </div>
+
+        <div class="booking-card">
+          <div class="calendly-embed" id="calendlyEmbed"></div>
+          <div class="booking-fallback" id="bookingFallback" hidden>
+            <div class="cal-icon">📅</div>
+            <h3>Pick a time that suits you</h3>
+            <p>Choose a 30-minute slot on my calendar. You'll get a confirmation email and calendar invite straight away.</p>
+            <a class="btn btn-primary" id="calendlyLink" href="#" target="_blank" rel="noopener">Open booking calendar</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#top" class="logo"><span class="logo-mark">G</span><span>Gambi<strong>HR</strong></span></a>
+        <p>The all-in-one HR system for growing teams.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <a href="#features">Services</a><a href="#pricing">Pricing</a><a href="#demo">Book a demo</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="#about">About us</a><a href="#faq">FAQ</a><a id="footerEmail" href="#">Contact</a>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <a href="#security">Security</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> GambiHR. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <!-- Mobile booking bar -->
+  <div class="mobile-cta" id="mobileCta">
+    <span>Free 30-min demo</span>
+    <a href="#demo" class="btn btn-primary btn-sm">Book a demo</a>
+  </div>
+
+  <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+  <script src="script.js"></script>
+</body>
+</html>
